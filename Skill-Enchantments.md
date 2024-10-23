@@ -12,7 +12,6 @@ Then you need to create a new .yml file named after what you want the enchantmen
   
 Just replace **`<your_skill_name>`** with whatever the name of your skill is. Once that is saved, start up the server and it should now exist within your server. Look back at the .yml file and it should now have all of the enchantment settings you can now customize. 
 ## Triggering Enchantments
-## Triggers and Activation
 
 | Trigger   | Activation           |
 |-----------|----------------------|
