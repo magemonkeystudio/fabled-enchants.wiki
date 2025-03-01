@@ -2,7 +2,7 @@
 Skill enchantments let you tap into the [Fabled editor](https://fabled.magemonkey.studio) for making skills and turn those skills into enchantments placed on items. 
 
 ## Creating a Skill Enchantment
-Once you have the skills created and added to ProSkillAPI via the normal process for ProSkillAPI, you just need to open up the folder at:  
+Once you have the skills created and added to Fabled via the normal process for Fabled, you just need to open up the folder at:  
   
 **`plugins/EnchantmentAPI/enchant/skill`**
   
