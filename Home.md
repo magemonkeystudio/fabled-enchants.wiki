@@ -17,16 +17,12 @@ FabledEnchants is a powerful enchantment engine that brings fully customizable, 
 - [[Enchantment Groups & Conflicts|enchant-groups]] – Prevent enchantment overlap by using group-based conflict logic.
 
 ### 🧑‍💻 Developer API
-- [[Plugin API Overview|plugin-api-overview]] – Overview of the FabledEnchants API for registering enchants in code.
-- [[Registering Enchants from Addons|registering-enchants-from-addons]] – Guide to building your own plugin that adds custom enchants.
+- [[Plugin API Overview|api]] – Overview of the FabledEnchants API for registering enchants in code.
+- [[Registering Enchants from Addons|plugin-integration]] – Guide to building your own plugin that adds custom enchants.
 
 ### 🔐 Permissions & Commands
 - [[Commands|commands]] – Full list of available commands, syntax, and permissions.
 - [[Permissions|permissions]] – Permissions for players, enchant control, and admin usage.
-
-### 🎒 Items & Customization
-- [[Sample Items & Lore|sample-items-lore]] – Examples of enchanted items, lore formatting, and best practices.
-- [[Advanced Item Configuration|advanced-item-configuration]] – Customize items with flags, model data, and built-in enchant bindings.
 
 ### ❓ Help
 - [[FAQ|faq]] – Frequently asked questions, including setup tips and plugin behavior explanations.
