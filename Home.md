@@ -24,10 +24,6 @@ FabledEnchants is a powerful enchantment engine that brings fully customizable, 
 - [[Commands|commands]]
 - [[Permissions|permissions]]
 
-### 💡 Examples & Use Cases
-- [[Sample Items & Lore|examples]]
-- [[Advanced Item Configuration|advanced-items]]
-
 ### ❓ Help
 - [[FAQ|faq]]
 - [[Troubleshooting|troubleshooting]]
