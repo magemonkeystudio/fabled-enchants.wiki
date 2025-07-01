@@ -6,18 +6,24 @@ Welcome to FabledEnchants! This page will guide you through installing the plugi
 
 ## ✅ Requirements
 
-- Minecraft 1.16+ (1.20+ recommended)
-- Java 17+
-- A supported economy plugin (if using costs)
-- (Optional) [[Fabled]] for skill-based enchantments
+The following plugins are **required** for FabledEnchants to function:
+
+- [Fabled](https://www.spigotmc.org/resources/fabled-an-rpg-engine-by-magemonkey-studio-formerly-proskillapi.91913/)  
+  Main RPG engine used for all skill logic.
+
+- [Fabled Enchants (Addon)](https://www.spigotmc.org/resources/fabled-addon-fabled-enchants-by-magemonkey-studio-formerly-proenchantmetapi.98425/)  
+  The enchantment layer that wraps skills as enchantments.
+
+- [Codex (Core)](https://www.spigotmc.org/resources/codex-core-plugin-by-magemonkey-studio-formerly-promccore.93608/)  
+  Required library for all MageMonkey Studio plugins.
 
 ---
 
 ## 📦 Installation
 
-1. Download `FabledEnchants.jar` from the Releases tab or your build.
-2. Drop it into your server’s `plugins/` directory.
-3. Restart the server to generate the plugin files.
+1. Download all three plugins listed above.
+2. Place the `.jar` files into your server’s `plugins/` folder.
+3. Restart the server to generate config files and directories.
 
 ---
 
@@ -31,7 +37,7 @@ plugins/
     ├── commands.yml            # Bukkit command bindings
     ├── enchants/
     │   ├── custom/             # Custom enchantment files
-    │   └── skill/              # Skill-based enchantment bindings
+    │   └── skill/              # Skill enchantment bindings to Fabled
     └── data/                   # Runtime data
 ```
 
@@ -41,57 +47,55 @@ plugins/
 
 1. Open `config.yml` to adjust global settings like:
     - Max enchantments per item
-    - Enabling enchantments via anvils/fishing
-    - Whether skill enchantments require mana
+    - Enable/disable enchantments on anvils, fishing, etc.
+    - Whether skill enchantments consume mana
 2. Use `/fabledenchants reload` to apply changes.
 
 → See the [[Configuration Guide|config]] for complete details.
 
 ---
 
-## 🧪 Creating Your First Enchantment (Skill-Based)
+## 🧪 Creating Your First Skill-Based Enchantment
 
-1. Go to [https://fabled.magemonkey.studio/](https://fabled.magemonkey.studio/) and create a custom skill.
-2. Download your skill file and place it into:
+1. Visit [https://fabled.magemonkey.studio/](https://fabled.magemonkey.studio/) and create a skill.
+2. Download the `.yml` file and place it in:
 
     ```
     plugins/Fabled/dynamic/skill/
     ```
 
-3. Open this folder:
+3. Navigate to:
 
     ```
     plugins/FabledEnchants/enchants/skill/
     ```
 
-4. Create a new `.yml` file named after the enchantment you want (e.g. `FireBurst.yml`), and put the following inside:
+4. Create a new file named after the enchantment you want (e.g. `FireBurst.yml`):
 
     ```yaml
     skill: FireBurst
     ```
 
-    Replace `FireBurst` with your skill’s name (case-sensitive).
+    Replace `FireBurst` with the name of your skill (case-sensitive).
 
-5. Start or reload the server. The `.yml` file will auto-populate with all available customization options for that enchantment.
+5. Start or reload your server. The file will now auto-fill with full enchantment configuration options.
 
 ---
 
-## 🎮 Triggering Enchantments
+## 🎮 Triggering Skill Enchantments
 
 | Trigger       | Activation                  |
 |---------------|------------------------------|
 | `Cast`        | Right-click with item        |
 | `Initialize`  | When equipping the item      |
 | `Cleanup`     | When unequipping the item    |
-| Other events  | Behave normally              |
-
-These depend on the skill type (e.g. passive, skillshot, target skill) defined in Fabled.
+| Other         | Behave as expected by the skill type |
 
 ---
 
 ## 🔁 Reloading
 
-Run this to apply changes live:
+Use this command to reload plugin files while the server is running:
 
 ```
 /fabledenchants reload
