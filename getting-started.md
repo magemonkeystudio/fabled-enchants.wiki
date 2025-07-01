@@ -21,87 +21,81 @@ Welcome to FabledEnchants! This page will guide you through installing the plugi
 
 ---
 
-## 🧩 Plugin Folder
-
-After the first run, the following folder will be created:
+## 🗂 Plugin Folder Structure
 
 ```
 plugins/
 └── FabledEnchants/
-    ├── config.yml
-    ├── enchantability.yml
-    ├── commands.yml
+    ├── config.yml              # Main config
+    ├── enchantability.yml      # Enchantment scaling rules
+    ├── commands.yml            # Bukkit command bindings
     ├── enchants/
-    │   ├── custom/
-    │   └── skill/
-    └── data/
+    │   ├── custom/             # Custom enchantment files
+    │   └── skill/              # Skill-based enchantment bindings
+    └── data/                   # Runtime data
 ```
 
 ---
 
 ## ⚙️ Basic Setup
 
-1. Open `config.yml` to adjust global settings:
+1. Open `config.yml` to adjust global settings like:
     - Max enchantments per item
-    - Whether anvils or fishing can apply enchantments
-    - Default enchantment behaviors
-2. Use `/fabledenchants reload` after editing any config.
+    - Enabling enchantments via anvils/fishing
+    - Whether skill enchantments require mana
+2. Use `/fabledenchants reload` to apply changes.
+
+→ See the [[Configuration Guide|config]] for complete details.
 
 ---
 
-## 🧪 First Enchantment
+## 🧪 Creating Your First Enchantment (Skill-Based)
 
-To test if the plugin is working:
-
-1. Add a simple enchantment in `enchants/custom/TestEnchant.yml`:
-
-    ```yaml
-    name: "TestEnchant"
-    description: "Just a test"
-    effect:
-      potion:
-        type: SPEED
-        duration: 60
-        amplifier: 1
-    ```
-
-2. Give yourself an item with this enchantment in the lore:
+1. Go to [https://fabled.magemonkey.studio/](https://fabled.magemonkey.studio/) and create a custom skill.
+2. Download your skill file and place it into:
 
     ```
-    /give @p diamond_sword{display:{Lore:['{"text":"§bTestEnchant I"}']}} 1
+    plugins/Fabled/dynamic/skill/
     ```
 
-3. Right-click or equip the item to see the effect.
+3. Open this folder:
 
----
+    ```
+    plugins/FabledEnchants/enchants/skill/
+    ```
 
-## 🔁 Reloading
-
-You can reload enchantments and settings live using:
-
-```
-/fabledenchants reload
-```
-
-Avoid editing files while the server is running unless you're using this command afterward.
-
----
-
-## 🧩 Optional: Enable Fabled Integration
-
-If Fabled is installed, FabledEnchants will auto-detect it.
-
-To add a skill-based enchantment:
-
-1. Place a `.yml` file in `enchants/skill/`:
+4. Create a new `.yml` file named after the enchantment you want (e.g. `FireBurst.yml`), and put the following inside:
 
     ```yaml
     skill: FireBurst
     ```
 
-2. Add `&cFireBurst I` to item lore.
+    Replace `FireBurst` with your skill’s name (case-sensitive).
 
-The skill will activate when the item is used.
+5. Start or reload the server. The `.yml` file will auto-populate with all available customization options for that enchantment.
+
+---
+
+## 🎮 Triggering Enchantments
+
+| Trigger       | Activation                  |
+|---------------|------------------------------|
+| `Cast`        | Right-click with item        |
+| `Initialize`  | When equipping the item      |
+| `Cleanup`     | When unequipping the item    |
+| Other events  | Behave normally              |
+
+These depend on the skill type (e.g. passive, skillshot, target skill) defined in Fabled.
+
+---
+
+## 🔁 Reloading
+
+Run this to apply changes live:
+
+```
+/fabledenchants reload
+```
 
 ---
 
