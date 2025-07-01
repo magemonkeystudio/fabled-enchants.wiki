@@ -1,6 +1,6 @@
 # 🧙 Welcome to the FabledEnchants Wiki
 
-FabledEnchants is a powerful enchantment engine that brings fully customizable, scalable, and skill-based enchantments to your Minecraft server. It integrates tightly with [[Fabled]] for skill support and offers deep control over enchantment behavior, availability, and balance.
+FabledEnchants is a powerful enchantment engine that brings fully customizable, scalable, and skill-based enchantments to your Minecraft server. It integrates with [Fabled](https://www.spigotmc.org/resources/fabled-an-rpg-engine-by-magemonkey-studio-formerly-proskillapi.91913/)  for skill support and offers deep control over enchantment behavior, availability, and balance.
 
 ---
 
