@@ -1,77 +1,52 @@
-# 🧪 Converting Fabled Skills to Fabled Enchants
+# 🧙 Welcome to the FabledEnchants Wiki
 
-FabledEnchants allows you to wrap existing **Fabled** plugin skills into custom enchantments. These enchantments can be applied to tools, armor, or weapons and trigger your skill when used.
-
----
-
-## 📦 Requirements
-
-- `Fabled` plugin installed  
-- `FabledEnchants` plugin installed  
-- A skill defined in:  
-  ```
-  /plugins/Fabled/skills/YourSkill.yml
-  ```
+FabledEnchants is a powerful enchantment engine that brings fully customizable, scalable, and skill-based enchantments to your Minecraft server. It integrates tightly with [[Fabled]] for skill support and offers deep control over enchantment behavior, availability, and balance.
 
 ---
 
-## 📝 Step 1: Create a Skill Enchantment File
+## 📚 Wiki Index
 
-Navigate to:  
+### 🛠 Getting Started
+- [[Getting Started|getting-started]]
+- [[Configuration Guide|config]]
+- [[Enchantability System|enchantability]]
+
+### ✨ Enchantments
+- [[Creating Custom Enchantments|creating-custom-enchants]]
+- [[Converting Fabled Skills to Enchants|skill-enchants]]
+- [[Enchantment Groups & Conflicts|enchant-groups]]
+
+### 🧑‍💻 Developer API
+- [[Plugin API Overview|api]]
+- [[Registering Enchants from Addons|plugin-integration]]
+
+### 🔐 Permissions & Commands
+- [[Commands|commands]]
+- [[Permissions|permissions]]
+
+### 💡 Examples & Use Cases
+- [[Sample Items & Lore|examples]]
+- [[Advanced Item Configuration|advanced-items]]
+
+### ❓ Help
+- [[FAQ|faq]]
+- [[Troubleshooting|troubleshooting]]
+
+---
+
+## 📂 Folder Structure
+
 ```
-/plugins/FabledEnchants/enchants/skill/
-```
-
-Create a new file (e.g. `FireBurst.yml`) and enter:
-
-```yaml
-skill: FireBurst
-```
-
-This binds the Fabled skill `FireBurst` as an enchantment named `FireBurst`.
-
----
-
-## ⚔️ Step 2: Add the Enchantment to an Item
-
-Apply the enchantment via commands, shop, or item config. The lore must match the format used by FabledEnchants:
-
-```yaml
-display: "Flaming Blade"
-material: DIAMOND_SWORD
-lore:
-  - "&cFireBurst I"
-```
-
-> ✅ The name must exactly match the enchantment file (`FireBurst`)  
-> 🎨 Lore uses color codes (`&c`) and Roman numerals (`I`, `II`, etc.)
-
----
-
-## 🖱️ Skill Activation Behavior
-
-- **Right-click (default)** = triggers `SkillShot`
-- **Right-click an entity** = triggers `TargetSkill`
-- **Equip/Unequip** = triggers `PassiveSkill`
-
----
-
-## ⚙️ Optional: Customize Behavior
-
-In the same `.yml` file, you can customize how the skill is triggered:
-
-```yaml
-effect:
-  skill: FireBurst
-  right-click: true  # Set false for left-click activation
+plugins/
+└── FabledEnchants/
+    ├── config.yml
+    ├── enchantability.yml
+    ├── enchants/
+    │   ├── custom/        ← Your custom enchantment definitions
+    │   └── skill/         ← Enchantments powered by Fabled skills
+    ├── data/              ← Player/equipment tracking (auto-managed)
 ```
 
 ---
 
-## 🧠 Notes
-
-- Cooldowns and mana cost follow Fabled settings  
-- Multiple enchantments on gear are supported  
-- FabledEnchants will skip loading if Fabled is missing  
-
----
+> 💬 Need help? Join the [Discord server](https://discord.gg/6UzkTe6RvW)
