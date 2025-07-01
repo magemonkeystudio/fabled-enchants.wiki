@@ -12,8 +12,8 @@ FabledEnchants is a powerful enchantment engine that brings fully customizable, 
 - [[Enchantability System|enchantability]]
 
 ### ✨ Enchantments
-- [[Converting Fabled Skills to Enchants|skill-enchants]]
 - [[Creating Custom Enchantments|creating-custom-enchants]]
+- [[Creating JAVA/API Enchantments|api-enchants]]
 - [[Enchantment Groups & Conflicts|enchant-groups]]
 
 ### 🧑‍💻 Developer API
