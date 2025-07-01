@@ -1,6 +1,24 @@
 # ⚔️ Enchantment Groups & Conflicts
 
-FabledEnchants supports enchantment conflict logic through the `group` setting in each enchantment’s configuration file. Groups are used to prevent mutually exclusive enchantments from being applied to the same item.
+FabledEnchants supports enchantment conflict logic through the `group` setting found inside each enchantment’s configuration file. Groups are used to prevent mutually exclusive enchantments from being applied to the same item.
+
+---
+
+## 📁 Where to Find the Group Setting
+
+The `group` setting is located in each custom enchantment file:
+
+```
+plugins/FabledEnchants/enchants/custom/<enchant>.yml
+```
+
+You will see a section like this after the file is auto-generated:
+
+```yaml
+group: 'Default'
+```
+
+You can change this to any group name to define conflict behavior.
 
 ---
 
@@ -76,8 +94,8 @@ Enchantments in the `"Default"` group do **not** conflict with anything. Use thi
 
 ## 🔁 Recap
 
-- Groups define **conflict logic**.
+- The `group` field is found inside each enchantment’s `.yml` file.
 - One enchantment per group can exist on a single item.
-- Grouping enchantments improves **balance** and **build design clarity**.
+- Grouping enchantments improves **balance** and **build clarity**.
 
 ---
