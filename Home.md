@@ -13,7 +13,7 @@ FabledEnchants is a powerful enchantment engine that brings fully customizable, 
 
 ### ✨ Enchantments
 - [[Creating Custom Enchantments|creating-custom-enchants]] – Learn to create enchantments from Fabled skills using YAML.
-- [[Creating JAVA/API Enchantments|creating-java-api-enchants]] – Use Java to define full-featured, event-driven custom enchants.
+- [[Creating JAVA/API Enchantments|api-enchants]] – Use Java to define full-featured, event-driven custom enchants.
 - [[Enchantment Groups & Conflicts|enchant-groups]] – Prevent enchantment overlap by using group-based conflict logic.
 
 ### 🧑‍💻 Developer API
