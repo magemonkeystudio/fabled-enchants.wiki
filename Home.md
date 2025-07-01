@@ -39,12 +39,13 @@ FabledEnchants is a powerful enchantment engine that brings fully customizable, 
 ```
 plugins/
 └── FabledEnchants/
-    ├── config.yml
-    ├── enchantability.yml
-    ├── enchants/
-    │   ├── custom/        ← Your custom enchantment definitions
-    │   └── skill/         ← Enchantments powered by Fabled skills
-    ├── data/              ← Player/equipment tracking (auto-managed)
+    ├── config.yml              # Main plugin configuration
+    ├── enchantability.yml      # Enchantment scaling & rules
+    ├── commands.yml            # Optional Bukkit command overrides
+    ├── enchants/               # All enchantment definitions
+    │   ├── custom/             # Manually created custom enchants
+    │   └── skill/              # Enchants powered by Fabled skills
+    └── data/                   # Runtime data (e.g. equipment cache)
 ```
 
 ---
